@@ -17,9 +17,11 @@ Colemak, which now ships with Windows as of 24H2, includes *AltGr* mapping for [
 2. Click *Download ZIP*
 3. Extract the zip files
 4. Run `setup.exe` from the installer folder
-5. Under *Settings > Time & Language > Language & Region > Preferred languages*, click on your language [e.g. *English (United States)*], click the three dots next to it, and select language options
-6. Under Keyboards, click *Add a keyboard* and select "Colemak (No AltGr)"
-7. **Optional:** Remove other keyboard layouts you don't want to use
+5. **Optional:** Restart your computer
+6. Open *Settings > Time & Language > Language & Region > Preferred languages*
+7. Click on your language [e.g. *English (United States)*], click the three dots next to it, and select language options
+8. Under Keyboards, click *Add a keyboard* and select "Colemak (No AltGr)".  If you don't see it, try restarting your computer and checking again.
+9.  **Optional:** Remove other keyboard layouts you don't want to use
 
 
 ## Via KLC file (for modifications)
@@ -31,4 +33,4 @@ You'll need to install [Microsoft Keyboard Layout Creator (MSKLC)](https://www.m
 3. Modify as wanted
 4. Click *Project*, then *Build DLL and Setup Package*
 5. The file will be validated and fresh installation files will be generated in your User Documents folder
-6. Run `setup.exe`
+6. Follow from steps 4 from the installer method above
